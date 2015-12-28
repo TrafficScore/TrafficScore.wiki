@@ -1,4 +1,4 @@
-Use account id from the [accounts](http://analytics.trafficscore.com/admin/index.php?view=accounts_list) list:
+Use account id from the [accounts](http://dev.admin.trafficscore.com/#/accounts) list:
 ```html
 <script>
 traffic_score_data = {
