@@ -7,7 +7,8 @@ SSL
 http://track.trafficscore.com/itrack/?account_id=NNNNN&event=test
 ```
 Then use it as image tag in any place you would like to track:
-<img src="http://track.trafficscore.com/itrack/?account_id=NNNNN&event=test" />
+
+    <img src="http://track.trafficscore.com/itrack/?account_id=NNNNN&event=test" />
 
 A complete list of parameters is below:
 
