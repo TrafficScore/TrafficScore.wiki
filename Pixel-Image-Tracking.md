@@ -4,7 +4,7 @@ http://track.trafficscore.com/itrack/?account_id=NNNNN&event=test
 ```
 SSL
 ```
-http://track.trafficscore.com/itrack/?account_id=NNNNN&event=test
+https://track.trafficscore.com/itrack/?account_id=NNNNN&event=test
 ```
 Then use it as image tag in any place you would like to track:
 
