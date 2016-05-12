@@ -24,5 +24,9 @@ v_trim|false|Vehicle Trim for the current page
 v_body|false|Vehicle Body for the current page
 v_color|false|Vehicle Color for the current page
 v_price|false|Vehicle Price for the current page
+v_condition|false|Vehicle Condition for the current page
+v_dealer|false|Vehicle Dealer for the current page
+v_dealer_name|false|Vehicle Dealer Name for the current page
+v_region|false|Vehicle Dealer Region for the current page
 event_value|false|A value to identify campaign or any particularity of the event.
 event_options|false|A JSON stringified object to add custom properties to the event. You could associate any property to your event, using this field.
